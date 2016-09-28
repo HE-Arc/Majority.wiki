@@ -8,4 +8,4 @@ L’intérêt supplémentaire qu’on souhaite ajouté à ce jeu est de faire de
 
 ## Maquette
 
-!https://github.com/HE-Arc/Majority/blob/master/Documentation/Maquette.png!
+![Maquette](https://github.com/HE-Arc/Majority/blob/master/Documentation/Maquette.png)
