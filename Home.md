@@ -6,3 +6,6 @@ Le jeu propose de rassembler plusieurs joueurs dans un quizz proposant 4 répons
 
 L’intérêt supplémentaire qu’on souhaite ajouté à ce jeu est de faire des statistiques sur les choix des joueurs (réponse majoritaire mais fausse, réponse correcte mais non majoritaire, …). Ces informations seront être stockées dans une base de données.
 
+## Maquette
+
+!https://github.com/HE-Arc/Majority/blob/master/Documentation/Maquette.png!
